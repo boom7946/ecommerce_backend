@@ -12,8 +12,8 @@ import javax.crypto.SecretKey;
 
 @Component
 public class JwtUtil {
-    private final long accessTokenExpirationMs = 2 * 60 * 1000; // 2 นาที
-    private final long refreshTokenExpirationMs = 5 * 60 * 1000; // 5 นาที
+    private final long accessTokenExpirationMs = 10 * 60 * 1000; // 2 นาที
+    private final long refreshTokenExpirationMs = 30 * 60 * 1000; // 5 นาที
     private final SecretKey key;
 
     public JwtUtil() {
